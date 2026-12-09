@@ -31,14 +31,33 @@ public class Ejemplo02 {
             cadenaFinal = String.format("%s%.2f\n", cadenaFinal, nota);
             entrada.nextLine(); // limpieza de buffer
 
-            System.out.println("Ingrese (s) si desea salir del ciclo ");
-            salida = entrada.nextLine();
-
+            System.out.println("Ingrese (s, si , yes, y ) si desea salir del ciclo ");
+            salida = entrada.nextLine(); // si
+            //   si == s == >
+            if (salida.equals("s, si, yes , y")) { // f
+                bandera = false;
+            }
+            if (salida.equals("s")) { // f
+                bandera = false;
+            }
+            if (salida.equals("si")) {
+                bandera = false;
+            }
+            if (salida.equals("yes")) {
+                bandera = false;
+            }
+            if (salida.equals("y")) {
+                bandera = false;
+            } else {
             
-            
+        }
 
-        } while (bandera); // (bandera==true)
+    }
 
-        System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
+    while (bandera); // (bandera==true)
+
+    System.out.printf (
+
+"Listado de Notas\n%s\n", cadenaFinal);
     }
 }

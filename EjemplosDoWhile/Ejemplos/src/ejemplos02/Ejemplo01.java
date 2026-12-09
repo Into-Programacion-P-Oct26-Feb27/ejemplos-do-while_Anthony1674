@@ -28,7 +28,7 @@ public class Ejemplo01 {
         int suma = 0;
         String informe = "";
         do {
-            informe = String.format("%d\n"  ,contador );
+            informe = String.format("%s%d\n" ,informe,contador );
             suma = suma + contador;
             contador = contador + 1;
         } while (contador <= 10);
@@ -39,5 +39,5 @@ public class Ejemplo01 {
 }
 /* 1 informe presenta todos los numeros y al final la suma de todos ellos
 
-2) informe pierdo lo que tenia la variable 
+2) presenta la ultima variable que guardo y no todos los neumeros, despues la suma de todos ellos 
 */ 
