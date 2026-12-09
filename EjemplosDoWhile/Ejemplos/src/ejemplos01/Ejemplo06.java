@@ -41,7 +41,7 @@ public class Ejemplo06 {
                     contador, 
                     operacion);
             contador = contador + 1;
-        } while (contador <= 10);
+        } while (contador <= 5);
 
     }
 }

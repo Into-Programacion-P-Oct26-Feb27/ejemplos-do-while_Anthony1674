@@ -7,13 +7,20 @@
  sean ingresados por teclado por el usuario.
  */
 package ejemplos02;
+
+import java.util.Locale;
+import java.util.Scanner;
+
 /**
  *
  * @author reroes
  */
+
 public class Ejemplo05 {
 
     public static void main(String[] args) {
+        Scanner entrada = new Scanner(System.in);
+        entrada.useLocale(Locale.US);
         // 2. numero, i[0, n]
         int numero;
         // 3. potencia, i[0, n]
@@ -28,7 +35,16 @@ public class Ejemplo05 {
         resultado = 1;
 
         int contador = 1;
-
+        System.out.println("ingrese un numero ");
+        numero = entrada.nextInt();
+        System.out.println("ingrese un numero ");
+        potencia = entrada.nextInt();
+        if  {(numero => potencia);
+                
+                
+            numero = 4;
+            potencia = 3;
+        } 
         do {
             resultado = resultado * numero;
             contador = contador + 1;

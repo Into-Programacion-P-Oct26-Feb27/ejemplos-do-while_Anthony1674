@@ -22,12 +22,14 @@ public class Ejemplo03 {
         boolean bandera = true;
         int salida;
         double sumaNotas = 0;
+        int contador;
+        contador = 1;
         
         do {
             System.out.println("Ingrese calificaciones");
             nota = entrada.nextDouble();
-            
-            
+            sumaNotas = sumaNotas + nota;
+            contador = contador + 1;
             System.out.println("Ingrese (-111) si desea salir del ciclo ");
             salida = entrada.nextInt();
 
@@ -36,8 +38,7 @@ public class Ejemplo03 {
             }
 
         } while (bandera); // (bandera==true)
-        
-        
-        System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
+
+        System.out.printf("\n%sListado de Notas%d\n", sumaNotas, cadenaFinal);
     }
 }
