@@ -48,9 +48,8 @@ public class Ejemplo02 {
             }
             if (salida.equals("y")) {
                 bandera = false;
-            } else { /*
-        utilice el condiconal if para que cuando ingrese s, si, yes, y la bandera salga negativa
-            /*
+            } else { 
+        
         }
 
     }
@@ -62,3 +61,6 @@ public class Ejemplo02 {
 "Listado de Notas\n%s\n", cadenaFinal);
     }
 }
+/*
+utilice el condiconal if para que cuando ingrese s, si, yes, y la bandera salga negativa
+*/
