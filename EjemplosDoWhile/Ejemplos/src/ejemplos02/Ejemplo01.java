@@ -26,11 +26,18 @@ public class Ejemplo01 {
     public static void main(String[] args) {
         int contador = 1;
         int suma = 0;
+        String informe = "";
         do {
-        
+            informe = String.format("%d\n"  ,contador );
+            suma = suma + contador;
             contador = contador + 1;
-        } while (contador <= 10); 
-        System.out.printf("%d\n", suma);
-    }
+        } while (contador <= 10);
+        informe = String.format("%sLa suma es: %d\n", informe, suma);
+        System.out.printf("%s\n", informe);
 
+    }
 }
+/* 1 informe presenta todos los numeros y al final la suma de todos ellos
+
+2) informe pierdo lo que tenia la variable 
+*/ 
